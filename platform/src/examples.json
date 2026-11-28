@@ -1,0 +1,42 @@
+{
+  "trainingCutoff": 0.47000000000000003,
+  "archiveCutoff": 0.14804126516640306,
+  "examples": [
+    {
+      "id": 22852,
+      "profile": { "player_last5_scored_percent": 80, "goalkeeper_last5_saved_percent": 40, "strong_foot_usage": 0.574, "weak_foot_usage": 0.18 },
+      "title": "Extra-time cup kick",
+      "probability": 0.7796742349244523,
+      "facts": [
+        { "label": "Match", "value": "Cup" },
+        { "label": "Minute", "value": "107′" },
+        { "label": "Kicker · last 5 scored", "value": "80%" },
+        { "label": "Keeper · last 5 saved", "value": "40%" }
+      ]
+    },
+    {
+      "id": 24298,
+      "profile": { "player_last5_scored_percent": 0, "goalkeeper_last5_saved_percent": 60, "strong_foot_usage": 0.629, "weak_foot_usage": 0.35 },
+      "title": "A close call",
+      "probability": 0.42057556072096425,
+      "facts": [
+        { "label": "Match", "value": "League" },
+        { "label": "Minute", "value": "62′" },
+        { "label": "Kicker · last 5 scored", "value": "0%" },
+        { "label": "Keeper · last 5 saved", "value": "60%" }
+      ]
+    },
+    {
+      "id": 24898,
+      "profile": { "player_last5_scored_percent": 20, "goalkeeper_last5_saved_percent": 80, "strong_foot_usage": 0.721, "weak_foot_usage": 0.422 },
+      "title": "A keeper in form",
+      "probability": 0.07989970974890497,
+      "facts": [
+        { "label": "Match", "value": "League" },
+        { "label": "Minute", "value": "56′" },
+        { "label": "Kicker · last 5 scored", "value": "20%" },
+        { "label": "Keeper · last 5 saved", "value": "80%" }
+      ]
+    }
+  ]
+}

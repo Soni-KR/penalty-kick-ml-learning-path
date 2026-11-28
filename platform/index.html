@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#145535" />
+    <link rel="icon" type="image/svg+xml" href="./penaltykick.svg" />
+    <script>
+      let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      try { const saved = localStorage.getItem('penaltykick-theme'); if (saved === 'dark' || saved === 'light') theme = saved; } catch {}
+      document.documentElement.dataset.bsTheme = theme;
+    </script>
+    <meta name="description" content="Step up to the spot. Explore real penalty predictions and see how a machine learning model makes the call." />
+    <title>PenaltyKick Lab — Matchday dashboard</title>
+  </head>
+  <body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+</html>
