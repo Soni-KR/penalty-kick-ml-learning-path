@@ -1,6 +1,7 @@
 import React, { useEffect, useState, useSyncExternalStore } from 'react';
 import CountUp from 'react-countup';
 import { createRoot } from 'react-dom/client';
+import { Analytics } from '@vercel/analytics/react';
 import { Radar } from 'react-chartjs-2';
 import { Chart, RadialLinearScale, PointElement, LineElement, Filler, Tooltip } from 'chart.js';
 import { Accordion, Alert, Badge, Button, Card, Container, Form, Nav, Navbar, ProgressBar, Tab, Tabs } from 'react-bootstrap';
@@ -164,6 +165,8 @@ function App() {
   }
 
   return <>
+    {/* Report the four named views separately even though navigation uses URL hashes. */}
+    {import.meta.env.PROD && <Analytics route={'/' + view} path={'/' + view} />}
     <a className="skip" href="#content" onClick={e => {e.preventDefault(); document.getElementById("content").focus();}}>Skip to content</a>
     <Navbar as="header" expand="lg" expanded={menu} onToggle={setMenu} className="masthead">
       <Container className="rail">
